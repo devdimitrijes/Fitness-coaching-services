@@ -1,0 +1,7 @@
+1) White: #edf0f4
+*hover: #c4d5ea
+
+2) Bright blue: #009afa
+*hover: #0573b8
+
+3) Light blue: #99b9e2
